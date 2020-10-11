@@ -20,3 +20,7 @@
 # v0.5.0
 * Support for read and write models from URDF files.
 * `lib` module to store and access data from industrial robots.
+
+# v0.6.0
+* Calculate and draw workspace (`ws` module)
+* Singularities analysis
